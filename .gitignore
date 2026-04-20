@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# LaTeX build artifacts
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.fdb_latexmk
+report/*.fls
+
+# Data (too large for git)
+data/dataset/data/train.nc
+data/dataset/data/test_24h_demo.nc
+data/dataset/data/test_48h_demo.nc
+data/train.nc
+data/test_24h_demo.nc
+data/test_48h_demo.nc
+
+# Numpy binary
+results/*.npy
